@@ -1,0 +1,174 @@
+[
+    {
+        "id": "infra-solar-victron",
+        "titulo": "Energía Solar Off-Grid (La Biblia)",
+        "categoria": "infraestructura",
+        "descripcion": "Manuales definitivos para la independencia energética eléctrica.",
+        "por_que_necesario": "La red eléctrica es el primer mecanismo de control. Si tienes un terreno rústico, tu libertad depende de tus baterías. Este material te enseña a no quemar tu inversión y a mantener tu nevera y router encendidos cuando todo lo demás se apague.",
+        "instrucciones_descarga": "1. Descarga el PDF 'Energy Unlimited'. 2. Baja el software 'VictronConnect' para PC/Android (guarda el .exe/.apk). 3. Descarga esquemas de cableado para 12V y 24V.",
+        "links": [
+            {
+                "texto": "Libro Energy Unlimited (Español)",
+                "url": "https://www.victronenergy.com.es/upload/documents/Book-Energy-Unlimited-ES.pdf"
+            },
+            {
+                "texto": "Esquemas Cableado (Wiring Unlimited)",
+                "url": "https://www.victronenergy.com/upload/documents/Wiring-Unlimited-EN.pdf"
+            }
+        ]
+    },
+    {
+        "id": "infra-agua-saneamiento",
+        "titulo": "Agua: Captación y Purificación",
+        "categoria": "infraestructura",
+        "descripcion": "Tecnologías low-tech para garantizar agua potable y saneamiento seco.",
+        "por_que_necesario": "Puedes vivir 3 semanas sin comida, pero solo 3 días sin agua. En un terreno sin conexión, necesitas saber construir filtros de arena, bombas de ariete (sin luz) y baños secos para no contaminar tu propia tierra.",
+        "instrucciones_descarga": "1. Busca manuales de 'Filtros Bioarena'. 2. Descarga la guía de 'Saneamiento Ecológico' de la UNESCO/FAO. 3. Busca vídeos sobre 'Bombas de Ariete Hidráulico'.",
+        "links": [
+            {
+                "texto": "Manual Tratamiento Agua (Sodis/Filtros)",
+                "url": "https://www.letras.mysite.com/manual_del_agua.pdf"
+            },
+            {
+                "texto": "Búsqueda: Baño Seco Compostero",
+                "url": "https://archive.org/search?query=compost+toilet+manual"
+            }
+        ]
+    },
+    {
+        "id": "infra-cultivo-bio",
+        "titulo": "Agricultura de Resistencia",
+        "categoria": "infraestructura",
+        "descripcion": "Métodos de cultivo intensivo y permacultura para espacios pequeños.",
+        "por_que_necesario": "Romper la dependencia del supermercado. Necesitas saber producir calorías rápido (patatas, maíz) y medicinas. La permacultura te enseña a diseñar tu terreno para que trabaje a tu favor con el mínimo esfuerzo.",
+        "instrucciones_descarga": "1. Descarga 'La vida en el campo' de John Seymour. 2. Busca 'El huerto medicinal'. 3. Descarga calendarios de siembra de tu zona.",
+        "links": [
+            {
+                "texto": "Repositorio FAO (Huertos)",
+                "url": "https://openknowledge.fao.org/search?f%5B0%5D=content_type%3Abook&f%5B1%5D=topic_label%3APlant%20production%2Fprotection"
+            },
+            {
+                "texto": "Búsqueda: John Seymour Autosuficiente",
+                "url": "https://archive.org/search?query=john+seymour+autosuficiente"
+            }
+        ]
+    },
+    {
+        "id": "salud-guia-medica",
+        "titulo": "Medicina de Supervivencia",
+        "categoria": "salud",
+        "descripcion": "Protocolos clínicos para cuando el 112 no responde o requiere ID biométrica.",
+        "por_que_necesario": "El conocimiento médico básico es poder. Este libro ('Donde no hay doctor') es el estándar mundial para medicina comunitaria. Cubre desde partos hasta suturas y diagnósticos de infecciones sin laboratorio.",
+        "instrucciones_descarga": "1. Descarga los PDFs por capítulos de Hesperian. 2. Prioriza: Primeros Auxilios, Enfermedades de la Piel y Odontología (Donde no hay dentista).",
+        "links": [
+            {
+                "texto": "Descargar: Donde no hay doctor",
+                "url": "https://es.hesperian.org/w/index.php/Descargar"
+            },
+            {
+                "texto": "Descargar: Donde no hay dentista",
+                "url": "https://es.hesperian.org/w/index.php/Descargar"
+            }
+        ]
+    },
+    {
+        "id": "conocimiento-kiwix",
+        "titulo": "El Arca del Conocimiento (Wikipedia)",
+        "categoria": "conocimiento",
+        "descripcion": "Toda la historia y ciencia humana en un solo archivo offline.",
+        "por_que_necesario": "Ante la reescritura de la historia o el apagón digital, poseer la base de datos de la civilización (Wikipedia completa) es un acto de rebeldía. Contiene la física, química e historia necesarias para reconstruir.",
+        "instrucciones_descarga": "1. Instala Kiwix Reader. 2. Descarga el archivo 'wikipedia_es_all_maxi.zim' (aprox 30-40GB). 3. Guárdalo en disco duro externo y tarjeta SD de seguridad.",
+        "links": [
+            {
+                "texto": "Kiwix (Wikipedia offline): para todos los dispositivos",
+                "url": "https://kiwix.org/es/applications/"
+            }
+        ]
+    },
+    {
+        "id": "conocimiento-mapas",
+        "titulo": "Navegación Táctica (OsmAnd)",
+        "categoria": "conocimiento",
+        "descripcion": "Cartografía topográfica militar y civil totalmente offline.",
+        "por_que_necesario": "Google Maps te rastrea y depende de la nube. OsmAnd funciona con satélites GPS puros (sin internet). Vital para rutas de escape, encontrar fuentes de agua y conocer la orografía de tu terreno.",
+        "instrucciones_descarga": "1. Instala la APK de OsmAnd (versión F-Droid recomendada). 2. Descarga los mapas 'Standard' y 'Contour lines' (curvas de nivel) de tu región. 3. Descarga sombreado de relieve.",
+        "links": [
+            {
+                "texto": "F-Droid (App Libre)",
+                "url": "https://f-droid.org/es/packages/net.osmand.plus/"
+            },
+            {
+                "texto": "Web Oficial",
+                "url": "https://osmand.net/"
+            }
+        ]
+    },
+    {
+        "id": "conocimiento-dev",
+        "titulo": "Biblioteca del Desarrollador (Docs)",
+        "categoria": "conocimiento",
+        "descripcion": "Documentación técnica para seguir programando sin StackOverflow.",
+        "por_que_necesario": "Como desarrollador, tu habilidad para crear software es una herramienta de trueque y construcción. Necesitas los manuales de Python, JS, Linux y redes locales para levantar infraestructuras digitales independientes.",
+        "instrucciones_descarga": "1. Entra en DevDocs.io. 2. Ve a Preferences > Offline. 3. Selecciona e instala: HTML, CSS, JavaScript, React, Astro, Linux, Docker.",
+        "links": [
+            {
+                "texto": "DevDocs Offline",
+                "url": "https://devdocs.io/settings"
+            }
+        ]
+    },
+    {
+        "id": "alma-disidencia",
+        "titulo": "Biblioteca Prohibida & Filosofía",
+        "categoria": "alma",
+        "descripcion": "Textos esenciales sobre control social, espiritualidad y libertad.",
+        "por_que_necesario": "Para detectar la manipulación, debes conocer el manual del manipulador. Aquí encontrarás textos sobre la agenda transhumanista, biopolítica y espiritualidad estoica para blindar tu mente.",
+        "instrucciones_descarga": "1. Usa las búsquedas directas. 2. Busca autores: Orwell, Huxley, Kaczynski, Ellul. 3. Descarga el 'Kybalion' y textos taoístas.",
+        "links": [
+            {
+                "texto": "Búsqueda: Transhumanismo Crítica",
+                "url": "https://archive.org/search?query=transhumanism+criticism"
+            },
+            {
+                "texto": "Búsqueda: Ingeniería Social",
+                "url": "https://archive.org/search?query=ingenieria+social+pdf"
+            }
+        ]
+    },
+    {
+        "id": "utilidades-privacidad",
+        "titulo": "Kit de Defensa Digital (Tails + Cifrado)",
+        "categoria": "utilidades",
+        "descripcion": "Herramientas para comunicaciones seguras y protección de datos.",
+        "por_que_necesario": "En la 'Granja Humana', la privacidad es el enemigo del sistema. Necesitas un sistema operativo amnésico (Tails) y cifrado fuerte (Veracrypt) para que tu información local sea inaccesible si confiscan tu equipo.",
+        "instrucciones_descarga": "1. Baja la ISO de Tails y graba en USB. 2. Descarga Veracrypt para crear contenedores cifrados donde guardarás esta biblioteca. 3. Baja KeePassXC para tus contraseñas.",
+        "links": [
+            {
+                "texto": "Tails OS",
+                "url": "https://tails.net/"
+            },
+            {
+                "texto": "VeraCrypt (Cifrado)",
+                "url": "https://www.veracrypt.fr/en/Downloads.html"
+            }
+        ]
+    },
+    {
+        "id": "utilidades-comms",
+        "titulo": "Comunicaciones Off-Grid (Meshtastic)",
+        "categoria": "utilidades",
+        "descripcion": "Protocolos de comunicación por radiofrecuencia sin internet.",
+        "por_que_necesario": "Cuando cortan internet o saturan las redes móviles, la radio sigue funcionando. Meshtastic permite chat de texto encriptado usando dispositivos LoRa baratos y solares. Crea tu propia red con vecinos.",
+        "instrucciones_descarga": "1. Descarga el firmware Meshtastic para placas ESP32/nRF. 2. Descarga la App de Android (el .apk) para manejar la radio por Bluetooth. 3. Guarda tutoriales de flasheo.",
+        "links": [
+            {
+                "texto": "Proyecto Meshtastic",
+                "url": "https://meshtastic.org/docs/getting-started/"
+            },
+            {
+                "texto": "Descarga de Firmware",
+                "url": "https://flasher.meshtastic.org/"
+            }
+        ]
+    }
+]
